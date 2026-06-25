@@ -1,0 +1,10 @@
+{
+    "sqltools.connections": [
+        {
+            "previewLimit": 50,
+            "driver": "SQLite",
+            "name": "day7_filtering_sorting",
+            "database": "${workspaceFolder:Day 7_SQL Filtering_Sorting_Practice}/Day07_practice.db"
+        }
+    ]
+}

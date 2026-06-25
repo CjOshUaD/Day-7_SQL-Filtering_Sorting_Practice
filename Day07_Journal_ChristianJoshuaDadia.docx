@@ -1,0 +1,23 @@
+16. How comfortable are you now with combining AND, OR, and NOT in a single WHERE clause? Which
+combination was the trickiest?
+
+    Combining AND, OR, and NOT in a single WHERE clause was definitely the trickiest part of today's lesson because I had to be extremely careful with operator precedence; for example, in Scenario 3 and 5, if you don't group your OR conditions inside parentheses, the AND operator takes over first and completely scrambles your filtered patient list.
+
+17. Compare BETWEEN, IN, and LIKE — which one feels most useful for hospital data, and why?
+
+    Out of BETWEEN, IN, and LIKE, I find IN to be the absolute most useful for hospital data because medical departments, room types, and patient statuses use predefined lists of categories, and IN lets us cleanly filter for them without writing messy, endless lines of OR statements.
+
+
+18. Why does ORDER BY almost always come BEFORE LIMIT in a query? What happens if the order is
+wrong?
+    I learned that ORDER BY must almost always come before LIMIT because the database engine needs to sort the entire dataset first to find out which rows are actually the highest or lowest; if you put LIMIT first, the query will just freeze a random sample of rows and sort only those, giving you completely incorrect results.
+
+19. If a doctor asked you for the “5 most expensive cases this month”, exactly which clauses would you
+use? Walk through your thinking.
+
+    If a doctor asked me for the "5 most expensive cases this month," I would instinctively use WHERE to filter the admission_date to the current month, ORDER BY billing_amount DESC to rank the costs from highest to lowest, and finally LIMIT 5 to return only those top records
+
+20. What is one real-world hospital question you would want to answer with SQL filtering/sorting in a
+future job?
+    In a future hospital role, I would love to use SQL filtering and sorting to find the average wait times or length of stay across different diagnostic categories, which would help management see exactly which departments are facing bottlenecks or resource shortages.
+
